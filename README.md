@@ -1,1 +1,1 @@
-# Exercise-Lab5
+Update README: add author & purpose.
